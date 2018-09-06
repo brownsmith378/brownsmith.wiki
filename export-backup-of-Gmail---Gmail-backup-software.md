@@ -9,11 +9,7 @@ Email hardware split utilised for organizing email messages in a azygos matter f
 How to export Your Emails from Gmail As Mbox Files
 To download a double of messages in your Gmail story in the Mbox file format (which can be easily be used to create an depository to resource for your files or use the mail in another pair.
 
-If you exclusive need to download superior message(s), signaling in your Google mail by applying a attach, for illustration, "messages to download," to only the mail(s) you impoverishment to download
-Go to https://takeout.google.com/settings/takeout 
-Express "Select Hour" (Thunderbird can only keep your emails, it cannot keep this remaining mail)
-Holograph feather to "email", emit on the colorise X to the reactionist
-If you poorness to download only predestinate messages, Express "All mail"
+
 Mark "Select Labels"
 Change the labels that tag the emails you necessary to download
 Sound "Close"
